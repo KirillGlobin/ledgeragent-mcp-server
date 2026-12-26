@@ -1,0 +1,9 @@
+{
+  "base_url": "https://1c.example.com/accounting",
+  "output_dir": "output",
+  "bank_input_dir": "inbox-bank",
+  "ens_input_dir": "inbox-ens",
+  "http_timeout_seconds": 120,
+  "chromium_path": "",
+  "vat_control_client": ""
+}
